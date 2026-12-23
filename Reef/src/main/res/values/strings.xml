@@ -1,7 +1,7 @@
 <resources xmlns:tools="http://schemas.android.com/tools" tools:ignore="MissingTranslation" tools:locale="en">
-    <string name="app_name" translatable="false">Reef</string>
-    <string name="accessibility_service_name">Reef Service</string>
-    <string name="app_description">Reef is an open source productivity app designed to help you reduce your screen time and improve your productivity.</string>
+    <string name="app_name" translatable="false">TideFocus</string>
+    <string name="accessibility_service_name">TideFocus Service</string>
+    <string name="app_description">TideFocus is an open-source focus and screen-time assistant, adapted for OPPO devices.</string>
     <string name="accessibility_service">Accessibility Service</string>
     <string name="accessibility_service_description">We use accessibility service to block distracting apps and help you focus on work.</string>
     <string name="accessibility_service_not_running">Reef service isn’t running</string>
@@ -307,20 +307,21 @@
 
     <!-- About Screen strings -->
     <string name="version_label">Version %1$s</string>
-    <string name="about_description">Open source productivity app to help you reduce screen time and improve digital wellbeing</string>
+    <string name="about_description">An open-source focus and screen-time assistant, adapted for OPPO devices.</string>
     <string name="developer_label">Developer</string>
     <string name="developer_description">Open source developer focused on building tools for productivity and security.</string>
     <string name="view_github_profile">View GitHub Profile</string>
     <string name="support_description_short">Help keep this project maintained and growing</string>
     <string name="donate">Donate</string>
-    <string name="donate_subtitle">Keep Reef free and ad-free forever</string>
+    <string name="donate_subtitle">Support the upstream open-source project</string>
     <string name="donate_dialog_title">Support Development</string>
     <string name="donate_dialog_message">Reef is completely free with no ads, tracking, or hidden costs. If you find it useful, please consider a small donation to help keep it that way. Your support means everything and keeps this project alive. Thank you!</string>
     <string name="donate_later">Maybe Later</string>
     <string name="donate_now">Donate</string>
     <string name="links_title">Links</string>
     <string name="discord_community">Discord Community</string>
-    <string name="source_code">Source Code</string>
+    <string name="source_code">Fork Source Code</string>
+    <string name="original_project_attribution">Original project: Reef by Pranav Purwar</string>
     <string name="report_issue">Report Issue</string>
     <string name="foss_label">Free and Open Source Software</string>
 
@@ -341,9 +342,9 @@
 
     <!-- Whitelist Screen strings -->
     <string name="whitelist_apps_title">Whitelist Apps</string>
-    <string name="accessibility_error_toast">You cannot use Reef without accessibility service enabled</string>
+    <string name="accessibility_error_toast">TideFocus needs its Accessibility service enabled to block apps.</string>
     <string name="required_permissions">Required Permissions</string>
-    <string name="permissions_description">To ensure Reef works correctly, please grant the following permissions.</string>
+    <string name="permissions_description">To ensure TideFocus works correctly, please grant the following permissions.</string>
     <string name="granted">Granted</string>
     <string name="grant">Grant</string>
 
