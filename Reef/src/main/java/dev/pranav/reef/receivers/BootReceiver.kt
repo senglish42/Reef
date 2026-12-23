@@ -9,6 +9,7 @@ import dev.pranav.reef.App
 import dev.pranav.reef.accessibility.FocusModeService
 import dev.pranav.reef.services.routines.RoutineAlarmScheduler
 import dev.pranav.reef.services.routines.RoutineSessionManager
+import dev.pranav.reef.util.AccessibilityRecovery
 import dev.pranav.reef.util.NotificationHelper
 import dev.pranav.reef.util.isPrefsInitialized
 import dev.pranav.reef.util.prefs
@@ -32,6 +33,9 @@ class BootReceiver: BroadcastReceiver() {
         when (intent.action) {
             Intent.ACTION_BOOT_COMPLETED,
             Intent.ACTION_MY_PACKAGE_REPLACED -> {
+                if (intent.action == Intent.ACTION_BOOT_COMPLETED) {
+                    AccessibilityRecovery.scheduleAfterBoot(safeContext)
+                }
                 restoreFocusMode(safeContext)
 
                 RoutineSessionManager.evaluateAndSync(safeContext)
