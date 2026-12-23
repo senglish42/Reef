@@ -5,6 +5,10 @@ on:
   pull_request:
   workflow_dispatch:
 
+concurrency:
+  group: android-ci-${{ github.ref }}
+  cancel-in-progress: true
+
 jobs:
   build:
     runs-on: ubuntu-latest
@@ -24,9 +28,11 @@ jobs:
 
       - name: Setup Gradle
         uses: gradle/actions/setup-gradle@v6
+        with:
+          cache-read-only: ${{ github.event_name == 'pull_request' }}
 
       - name: Build with gradle
-        run: ./gradlew clean assemble
+        run: ./gradlew clean assembleDebug
 
       - name: Upload debug apks
         uses: actions/upload-artifact@v7
@@ -34,8 +40,3 @@ jobs:
           name: app-debug
           path: Reef/build/outputs/apk/debug
 
-      - name: Upload release apks
-        uses: actions/upload-artifact@v7
-        with:
-          name: app-release
-          path: Reef/build/outputs/apk/release
