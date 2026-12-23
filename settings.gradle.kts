@@ -24,7 +24,7 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "Reef"
+rootProject.name = "TideFocus"
 include(":Reef")
 include(":appintro")
 include(":appintro")
