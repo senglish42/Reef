@@ -157,6 +157,7 @@ object Whitelist {
 
     val allowedApps = hashSetOf(
         "com.senglish42.tidefocus",
+        "com.senglish42.tidefocus",
         "dev.pranav.reef",
         "dev.pranav.applock",
 
