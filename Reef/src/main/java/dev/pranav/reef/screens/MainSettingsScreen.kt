@@ -157,6 +157,50 @@ fun MainSettingsContent(
             }
         }
 
+        if (Build.MANUFACTURER.equals("OPPO", ignoreCase = true)) {
+            item {
+                SettingsCard(index = 0, listSize = 1) {
+                    ListItem(
+                        modifier = Modifier
+                            .clickable {
+                                val intent = Intent(Settings.ACTION_APPLICATION_DETAILS_SETTINGS).apply {
+                                    data = Uri.fromParts("package", context.packageName, null)
+                                }
+                                context.startActivity(intent)
+                            }
+                            .padding(4.dp),
+                        leadingContent = {
+                            Icon(
+                                imageVector = Icons.Rounded.Info,
+                                contentDescription = null,
+                                tint = MaterialTheme.colorScheme.secondary
+                            )
+                        },
+                        headlineContent = {
+                            Text(
+                                text = stringResource(R.string.oppo_setup_title),
+                                style = MaterialTheme.typography.titleMedium
+                            )
+                        },
+                        supportingContent = {
+                            Text(
+                                text = stringResource(R.string.oppo_setup_description),
+                                style = MaterialTheme.typography.bodySmall
+                            )
+                        },
+                        trailingContent = {
+                            Text(
+                                text = stringResource(R.string.oppo_open_app_settings),
+                                style = MaterialTheme.typography.labelMedium,
+                                color = MaterialTheme.colorScheme.primary
+                            )
+                        },
+                        colors = ListItemDefaults.colors(containerColor = Color.Transparent)
+                    )
+                }
+            }
+        }
+
         item {
             HorizontalDivider(modifier = Modifier.padding(vertical = 12.dp, horizontal = 8.dp))
         }
