@@ -115,6 +115,10 @@ import kotlinx.coroutines.delay
 import kotlinx.coroutines.launch
 
 class MainActivity : ComponentActivity() {
+    // The recovery helper must not require its own accessibility service.
+    private val isRecoveryHelper: Boolean
+        get() = packageName == "com.senglish42.tidefocus.recoverytest"
+
     private var pendingFocusModeStart = false
     private var hasCheckedPermissions = false
     private var shouldNavigateToTimer = false
@@ -333,7 +337,7 @@ class MainActivity : ComponentActivity() {
                 ) { innerPadding ->
                     NavHost(
                         navController = navController,
-                        startDestination = Screen.Home,
+                        startDestination = if (isRecoveryHelper) Screen.Settings else Screen.Home,
                         modifier = Modifier
                             .fillMaxSize()
                             .padding(
@@ -721,7 +725,7 @@ class MainActivity : ComponentActivity() {
 
     override fun onResume() {
         super.onResume()
-        if (!hasCheckedPermissions && !prefs.getBoolean("first_run", true)) {
+        if (!isRecoveryHelper && !hasCheckedPermissions && !prefs.getBoolean("first_run", true)) {
             hasCheckedPermissions = true
             lifecycleScope.launch {
                 delay(1_500)
