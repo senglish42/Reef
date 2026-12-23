@@ -16,21 +16,36 @@ import dev.pranav.reef.accessibility.BlockerService
 import java.util.concurrent.TimeUnit
 
 /**
- * Opt-in recovery for devices that clear TideFocus from the enabled accessibility
- * service list during boot. This uses the development-only WRITE_SECURE_SETTINGS
- * permission; the user must grant it explicitly with ADB.
+ * Opt-in recovery helper for devices that clear the installed TideFocus service
+ * from the enabled accessibility list during boot. In the recovery-test build this
+ * restores the stable package, preserving its existing app data and blocklist.
+ * This uses development-only WRITE_SECURE_SETTINGS, granted explicitly with ADB.
  */
 object AccessibilityRecovery {
     const val PREF_KEY = "accessibility_recovery_enabled"
     private const val TAG = "AccessibilityRecovery"
     private const val WORK_NAME = "TideFocusAccessibilityRecovery"
+    // The debug recovery helper targets the already-installed stable TideFocus app.
+    private const val TARGET_APPLICATION_ID = "com.senglish42.tidefocus"
 
     fun hasWriteSecureSettingsPermission(context: Context): Boolean =
         context.checkSelfPermission(Manifest.permission.WRITE_SECURE_SETTINGS) ==
             PackageManager.PERMISSION_GRANTED
 
+    private fun targetComponent(): ComponentName = ComponentName(
+        TARGET_APPLICATION_ID,
+        BlockerService::class.java.name
+    )
+
+    fun isTargetServiceInstalled(context: Context): Boolean = try {
+        context.packageManager.getServiceInfo(targetComponent(), 0)
+        true
+    } catch (_: PackageManager.NameNotFoundException) {
+        false
+    }
+
     fun isServiceListedAsEnabled(context: Context): Boolean {
-        val expected = ComponentName(context, BlockerService::class.java).flattenToString()
+        val expected = targetComponent().flattenToString()
         val enabled = Settings.Secure.getString(
             context.contentResolver,
             Settings.Secure.ENABLED_ACCESSIBILITY_SERVICES
@@ -38,6 +53,13 @@ object AccessibilityRecovery {
 
         return enabled.split(':').any { it.trim().equals(expected, ignoreCase = true) }
     }
+
+    fun isTargetServiceEnabled(context: Context): Boolean =
+        Settings.Secure.getInt(
+            context.contentResolver,
+            Settings.Secure.ACCESSIBILITY_ENABLED,
+            0
+        ) == 1 && isServiceListedAsEnabled(context)
 
     fun scheduleAfterBoot(context: Context) {
         val safeContext = context.createDeviceProtectedStorageContext()
@@ -82,7 +104,12 @@ object AccessibilityRecovery {
             return false
         }
 
-        val component = ComponentName(context, BlockerService::class.java).flattenToString()
+        if (!isTargetServiceInstalled(context)) {
+            Log.e(TAG, "The installed TideFocus accessibility service was not found")
+            return false
+        }
+
+        val component = targetComponent().flattenToString()
         val currentValue = Settings.Secure.getString(
             context.contentResolver,
             Settings.Secure.ENABLED_ACCESSIBILITY_SERVICES
