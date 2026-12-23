@@ -66,7 +66,7 @@ fun AccessibilityRecoverySettings() {
     }
 
     val copyToast = stringResource(R.string.accessibility_recovery_copied)
-    val command = "adb shell pm grant ${context.packageName} android.permission.WRITE_SECURE_SETTINGS"
+    val command = ".\\adb shell pm grant ${context.packageName} android.permission.WRITE_SECURE_SETTINGS"
 
     SettingsCard(index = 0, listSize = 1) {
         Column {
