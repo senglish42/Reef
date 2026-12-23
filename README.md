@@ -1,17 +1,9 @@
 <div align="center">
-  <img src="Reef/src/main/ic_launcher-playstore.png" width="200" />
-
   <h1>TideFocus</h1>
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://opensource.org/licenses/MIT)
 [![Translation](https://img.shields.io/badge/Weblate-Contribute-green.svg)](https://hosted.weblate.org/engage/reef/)
 
-</div>
-
-<div align="center">
-  <a href="https://apt.izzysoft.de/packages/dev.pranav.reef">
-    <img alt="Get it on IzzyOnDroid" height="80" src="https://gitlab.com/IzzyOnDroid/repo/-/raw/master/assets/IzzyOnDroid.png" />
-  </a>
 </div>
 
 TideFocus is an independent derivative Android app designed to help you reclaim your focus and build healthier
@@ -61,12 +53,9 @@ proven productivity techniques like Pomodoro—all wrapped in a beautiful Materi
 
 ---
 
-## Why Reef?
+## Why TideFocus?
 
-Unlike other screen time apps with paywalls, subscriptions, and limited features, Reef is completely
-free and open source. No premium features locked behind payments, no artificial limitations. Built
-with modern Android technologies and the latest Material 3 Expressive design language, it provides a
-beautiful experience while helping you build healthier digital habits.
+TideFocus keeps the upstream app's free, open-source focus tools and adds a separate OPPO-oriented build identity and background-activity guidance. It retains the upstream feature set while we validate service resilience on real ColorOS hardware.
 
 ---
 
@@ -82,32 +71,13 @@ On first launch, a guided setup walks you through granting the required permissi
 
 ## Help Translate
 
-Reef is available in multiple languages. Help make it accessible to more people by contributing
-translations on [Weblate](https://hosted.weblate.org/engage/reef/).
+Most translations are inherited from the upstream Reef project. Fork-specific additions are currently localized in English, Russian, and Brazilian Portuguese.
 
 ---
 
 ## Support Development
 
-If TideFocus has been helpful to you, please consider supporting the original Reef project.
-Every contribution matters.
-
-**Open Collective:** https://opencollective.com/invokevirtual
-
-**Bitcoin (BTC):** `bc1q3eesyfn7lhql4c2khv56cyvw2374zkhe7r97hz`
-
-**Ethereum (ETH):** `0xD80A8D6E0fa433A8bDFC2D3F325159Db70605816`
-
-**Monero (XMR):**
-`848dAWBVk8GMaoRHg6HUP5CbkpY9pJra1KNQAo9yJ6vbJLFsjFD8ZHkGpi6FhVY7rsD4U9iR7brk64eknsC3bS7tV9JRU4f`
-
-**Solana (SOL):** `7FxTAJLmhXFp6wxVbUTpf8jDmzEX1CKVMdE8oLPNQvyb`
-
-**Litecoin (LTC):** `ltc1q3pqyj5ge5rdmqr00w03x4tlhm6rhcc6wrfyx8k`
-
-**UPI (India):** `pranavpurwar@fam`
-
-<img src="upi.jpeg" width="200" />
+TideFocus is not a separate commercial project. To support the original app, visit [Reef's Open Collective](https://opencollective.com/invokevirtual).
 
 ---
 
@@ -165,4 +135,4 @@ SOFTWARE.
 
 ---
 
-Thank you for using Reef! Together, we can build healthier digital habits.
+Thank you for using TideFocus. Together, we can build healthier digital habits.
