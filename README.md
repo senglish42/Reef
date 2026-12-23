@@ -1,10 +1,9 @@
 <div align="center">
   <img src="Reef/src/main/ic_launcher-playstore.png" width="200" />
 
-  <h1>Reef</h1>
+  <h1>TideFocus</h1>
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://opensource.org/licenses/MIT)
-[![IzzyOnDroid](https://img.shields.io/badge/IzzyOnDroid-Repo-blue.svg)](https://apt.izzysoft.de/packages/dev.pranav.reef)
 [![Translation](https://img.shields.io/badge/Weblate-Contribute-green.svg)](https://hosted.weblate.org/engage/reef/)
 
 </div>
@@ -15,8 +14,8 @@
   </a>
 </div>
 
-Reef is an open-source Android app designed to help you reclaim your focus and build healthier
-digital habits. Block distracting apps, track your screen time with detailed analytics, and use
+TideFocus is an independent derivative Android app designed to help you reclaim your focus and build healthier
+digital habits on OPPO devices running ColorOS. It is based on the open-source Reef project and aims to improve service resilience. Block distracting apps, track your screen time with detailed analytics, and use
 proven productivity techniques like Pomodoro—all wrapped in a beautiful Material You design.
 
 **No ads • No subscriptions • No tracking • Completely free**
@@ -73,8 +72,9 @@ beautiful experience while helping you build healthier digital habits.
 
 ## Getting Started
 
-Download from [GitHub Releases](https://github.com/aload0/Reef/releases)
-or [IzzyOnDroid](https://apt.izzysoft.de/packages/dev.pranav.reef).
+Builds are published as GitHub Actions artifacts in this repository.
+
+This project is derived from [Reef by Pranav Purwar](https://github.com/aload0/Reef). Upstream attribution is also included in the app's About screen.
 
 On first launch, a guided setup walks you through granting the required permissions.
 
@@ -89,7 +89,7 @@ translations on [Weblate](https://hosted.weblate.org/engage/reef/).
 
 ## Support Development
 
-If Reef has been helpful to you, please consider supporting its development with a small donation.
+If TideFocus has been helpful to you, please consider supporting the original Reef project.
 Every contribution matters.
 
 **Open Collective:** https://opencollective.com/invokevirtual
@@ -108,6 +108,12 @@ Every contribution matters.
 **UPI (India):** `pranavpurwar@fam`
 
 <img src="upi.jpeg" width="200" />
+
+---
+
+## Original project
+
+TideFocus is an independent derivative of [Reef](https://github.com/aload0/Reef) by Pranav Purwar. The original MIT license notice is retained, and the About screen links back to the upstream project.
 
 ---
 
