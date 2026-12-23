@@ -351,4 +351,7 @@
     <string name="save">Сохранить</string>
     <string name="website_blocklist">Сайт Blocklist</string>
     <string name="website_blocklist_desc">Управление заблокированными веб-сайтами</string>
+    <string name="oppo_setup_title">Настройка фоновой работы OPPO / ColorOS</string>
+    <string name="oppo_setup_description">В актуальных версиях ColorOS откройте Настройки → Батарея → Настройки энергосбережения → Управление расходом батареи приложениями → TideFocus и разрешите фоновую активность. Если есть пункт «Автозапуск», включите его. Также закрепите TideFocus в списке недавних приложений. Названия меню могут отличаться.</string>
+    <string name="oppo_open_app_settings">Открыть настройки TideFocus</string>
 </resources>
