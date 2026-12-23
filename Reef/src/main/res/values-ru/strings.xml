@@ -354,4 +354,10 @@
     <string name="oppo_setup_title">Настройка фоновой работы OPPO / ColorOS</string>
     <string name="oppo_setup_description">В актуальных версиях ColorOS откройте Настройки → Батарея → Настройки энергосбережения → Управление расходом батареи приложениями → TideFocus и разрешите фоновую активность. Если есть пункт «Автозапуск», включите его. Также закрепите TideFocus в списке недавних приложений. Названия меню могут отличаться.</string>
     <string name="oppo_open_app_settings">Открыть настройки TideFocus</string>
+    <string name="accessibility_recovery_title">Восстанавливать доступность после перезагрузки</string>
+    <string name="accessibility_recovery_description">Если функция включена, TideFocus будет пытаться повторно включить свою службу специальных возможностей после перезагрузки. Другие включённые службы сохраняются; если системная доступность была выключена целиком, они тоже могут снова активироваться. Перед отключением службы в настройках Android сначала выключите эту функцию здесь.</string>
+    <string name="accessibility_recovery_permission_required">Нужно один раз выдать разрешение через ADB. Это разрешение разработчика позволяет TideFocus изменять защищённые настройки Android. Выдавайте его только сборке, которой доверяете.</string>
+    <string name="accessibility_recovery_copy_command">Скопировать команду ADB</string>
+    <string name="accessibility_recovery_enable_first">Сначала включите TideFocus в настройках специальных возможностей</string>
+    <string name="accessibility_recovery_copied">Команда ADB скопирована</string>
 </resources>
