@@ -4,9 +4,9 @@
     <string name="app_description">TideFocus is an open-source focus and screen-time assistant, adapted for OPPO devices.</string>
     <string name="accessibility_service">Accessibility Service</string>
     <string name="accessibility_service_description">We use accessibility service to block distracting apps and help you focus on work.</string>
-    <string name="accessibility_service_not_running">Reef service isn’t running</string>
-    <string name="accessibility_service_not_running_description">Android shows Reef as enabled, but the service is not connected. Turn Reef off and on again in Accessibility settings.</string>
-    <string name="accessibility_service_disabled_title">Reef Accessibility is disabled</string>
+    <string name="accessibility_service_not_running">TideFocus service isn’t running</string>
+    <string name="accessibility_service_not_running_description">Android shows TideFocus as enabled, but the service is not connected. Turn TideFocus off and on again in Accessibility settings.</string>
+    <string name="accessibility_service_disabled_title">TideFocus Accessibility is disabled</string>
     <string name="open_accessibility_settings">Open Accessibility settings</string>
     <string name="accessibility_service_app_limit">We use accessibility service to enforce per-app screen time limits.</string>
     <string name="agree">Agree</string>
@@ -23,9 +23,9 @@
     <string name="battery_optimization_exception">Battery Optimization Exception</string>
     <string name="battery_optimization_exception_description">Please grant the battery optimization exceptions to continue.</string>
     <string name="exact_alarm_permission">Schedule Exact Alarms</string>
-    <string name="exact_alarm_permission_description">Allow Reef to schedule exact alarms for routines. This ensures your app blocking routines start and stop at the exact times you set.</string>
+    <string name="exact_alarm_permission_description">Allow TideFocus to schedule exact alarms for routines. This ensures your app blocking routines start and stop at the exact times you set.</string>
     <string name="do_not_disturb_permission">Do Not Disturb Permission</string>
-    <string name="do_not_disturb_permission_description">Allow Reef to enable Do Not Disturb during focus sessions to minimize distractions. This can help you stay focused by silencing notifications while you work.</string>
+    <string name="do_not_disturb_permission_description">Allow TideFocus to enable Do Not Disturb during focus sessions to minimize distractions. This can help you stay focused by silencing notifications while you work.</string>
 
     <string name="whitelist_apps">Whitelist apps</string>
     <string name="whitelist_apps_desc">Select apps to exclude from focus mode</string>
@@ -89,7 +89,7 @@
     <string name="join_discord">Join Discord</string>
     <string name="maybe_later">Maybe Later</string>
     <string name="support_development">Support Development</string>
-    <string name="support_development_desc">If you enjoy using Reef, consider supporting its development. Your contributions help us keep the app free and open source.</string>
+    <string name="support_development_desc">If you enjoy using TideFocus, consider supporting the original Reef project. Your contributions help keep this derivative open source.</string>
     <string name="any_amount_helps">Your support of any amount helps keep this project alive and improving.</string>
 
     <!-- Settings strings -->
@@ -315,7 +315,7 @@
     <string name="donate">Donate</string>
     <string name="donate_subtitle">Support the upstream open-source project</string>
     <string name="donate_dialog_title">Support Development</string>
-    <string name="donate_dialog_message">Reef is completely free with no ads, tracking, or hidden costs. If you find it useful, please consider a small donation to help keep it that way. Your support means everything and keeps this project alive. Thank you!</string>
+    <string name="donate_dialog_message">TideFocus is an independent open-source derivative of Reef. Consider supporting the original project and its continued development. Thank you!</string>
     <string name="donate_later">Maybe Later</string>
     <string name="donate_now">Donate</string>
     <string name="links_title">Links</string>
@@ -462,4 +462,7 @@
     <string name="launch_limit_count">Daily Launch Limit Count</string>
     <string name="launches_suffix">launches</string>
 
+    <string name="oppo_setup_title">OPPO / ColorOS background setup</string>
+    <string name="oppo_setup_description">On recent ColorOS versions, open Settings → Battery → Power saving settings → App battery management → TideFocus and allow background activity. If your phone offers Auto launch, enable it too. Lock TideFocus in the Recents screen. Menu names can vary by device and software version.</string>
+    <string name="oppo_open_app_settings">Open TideFocus app settings</string>
 </resources>
