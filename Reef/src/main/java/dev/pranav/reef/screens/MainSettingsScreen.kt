@@ -202,6 +202,10 @@ fun MainSettingsContent(
         }
 
         item {
+            AccessibilityRecoverySettings()
+        }
+
+        item {
             HorizontalDivider(modifier = Modifier.padding(vertical = 12.dp, horizontal = 8.dp))
         }
 
