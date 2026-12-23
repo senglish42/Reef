@@ -366,7 +366,7 @@ fun LinksSection() {
                 onClick = {
                     val intent = Intent(
                         Intent.ACTION_VIEW,
-                        "https://github.com/PranavPurwar/Reef".toUri()
+                        "https://github.com/senglish42/Reef".toUri()
                     )
                     context.startActivity(intent)
                 }
@@ -379,12 +379,25 @@ fun LinksSection() {
                 onClick = {
                     val intent = Intent(
                         Intent.ACTION_VIEW,
-                        "https://github.com/PranavPurwar/Reef/issues".toUri()
+                        "https://github.com/senglish42/Reef/issues".toUri()
                     )
                     context.startActivity(intent)
                 }
             )
         }
+
+        LinkCard(
+            title = stringResource(R.string.original_project_attribution),
+            icon = Icons.Outlined.Code,
+            modifier = Modifier.fillMaxWidth(),
+            onClick = {
+                val intent = Intent(
+                    Intent.ACTION_VIEW,
+                    "https://github.com/aload0/Reef".toUri()
+                )
+                context.startActivity(intent)
+            }
+        )
     }
 }
 
