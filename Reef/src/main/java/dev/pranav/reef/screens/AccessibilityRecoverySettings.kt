@@ -31,7 +31,6 @@ import androidx.lifecycle.LifecycleEventObserver
 import androidx.lifecycle.compose.LocalLifecycleOwner
 import dev.pranav.reef.R
 import dev.pranav.reef.util.AccessibilityRecovery
-import dev.pranav.reef.util.ServiceHealthChecker
 import dev.pranav.reef.util.prefs
 
 @Composable
@@ -43,7 +42,7 @@ fun AccessibilityRecoverySettings() {
         mutableStateOf(AccessibilityRecovery.hasWriteSecureSettingsPermission(context))
     }
     var serviceEnabled by remember {
-        mutableStateOf(ServiceHealthChecker.isAccessibilitySettingEnabled(context))
+        mutableStateOf(AccessibilityRecovery.isTargetServiceEnabled(context))
     }
     var recoveryEnabled by remember {
         mutableStateOf(prefs.getBoolean(AccessibilityRecovery.PREF_KEY, false))
@@ -53,7 +52,7 @@ fun AccessibilityRecoverySettings() {
         fun refreshState() {
             hasWritePermission =
                 AccessibilityRecovery.hasWriteSecureSettingsPermission(context)
-            serviceEnabled = ServiceHealthChecker.isAccessibilitySettingEnabled(context)
+            serviceEnabled = AccessibilityRecovery.isTargetServiceEnabled(context)
             recoveryEnabled = prefs.getBoolean(AccessibilityRecovery.PREF_KEY, false)
         }
 
