@@ -466,9 +466,9 @@
     <string name="oppo_setup_description">On recent ColorOS versions, open Settings → Battery → Power saving settings → App battery management → TideFocus and allow background activity. If your phone offers Auto launch, enable it too. Lock TideFocus in the Recents screen. Menu names can vary by device and software version.</string>
     <string name="oppo_open_app_settings">Open TideFocus app settings</string>
     <string name="accessibility_recovery_title">Restore accessibility after reboot</string>
-    <string name="accessibility_recovery_description">When enabled, TideFocus will try to turn its Accessibility service back on after reboot. Other enabled services are preserved; this can also reactivate other services if Android Accessibility was globally off. Turn this off here before disabling the service in Android settings.</string>
+    <string name="accessibility_recovery_description">This helper restores the Accessibility service of your already-installed TideFocus app after reboot, preserving its existing blocklist and settings. Other enabled services are preserved; if Android Accessibility was globally off, they may be reactivated too. Turn this off here before disabling TideFocus in Android settings.</string>
     <string name="accessibility_recovery_permission_required">One-time ADB permission required. This development permission lets TideFocus change secure Android settings. Grant it only to a build you trust.</string>
     <string name="accessibility_recovery_copy_command">Copy ADB command</string>
-    <string name="accessibility_recovery_enable_first">Enable TideFocus in Accessibility settings first</string>
+    <string name="accessibility_recovery_enable_first">Enable the installed TideFocus service in Android Accessibility settings first</string>
     <string name="accessibility_recovery_copied">ADB command copied</string>
 </resources>
