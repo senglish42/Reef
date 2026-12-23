@@ -26,6 +26,11 @@ android {
     }
 
     buildTypes {
+        debug {
+            // Keep the recovery experiment separate from the already-installed TideFocus app.
+            applicationIdSuffix = ".recoverytest"
+            versionNameSuffix = "-recoverytest"
+        }
         release {
             isMinifyEnabled = true
             isShrinkResources = true
