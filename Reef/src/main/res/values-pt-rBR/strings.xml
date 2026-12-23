@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="accessibility_service_name">Serviço Reef</string>
-    <string name="app_description">Reef é um aplicativo de código aberto de produtividade feito para ajudar a reduzir seu tempo de tela e melhorar sua produtividade.</string>
+    <string name="accessibility_service_name">Serviço TideFocus</string>
+    <string name="app_description">TideFocus é um aplicativo de código aberto de produtividade feito para ajudar a reduzir seu tempo de tela e melhorar sua produtividade.</string>
     <string name="accessibility_service">Acessibilidade</string>
     <string name="accessibility_service_description">Nós usamos serviços de acessibilidade para bloquear aplicativos que distraem e te ajudar a focar no trabalho.</string>
     <string name="accessibility_service_app_limit">Nós utilizamos serviços de acessibilidade para aplicar tempo limite de tela para cada aplicativo.</string>
@@ -39,9 +39,9 @@
     <string name="focus_mode_channel_name">Modo de foco</string>
     <string name="app_usage_desc">Rastrear seu tempo de tela</string>
     <string name="exact_alarm_permission">Agendar Alarmes Exatos</string>
-    <string name="exact_alarm_permission_description">Permitir Reef para agendar alarmes exatos para rotinas. Isso garante que as rotinas de bloqueio do aplicativo comecem e parem nos horários exatos que você define.</string>
+    <string name="exact_alarm_permission_description">Permitir TideFocus para agendar alarmes exatos para rotinas. Isso garante que as rotinas de bloqueio do aplicativo comecem e parem nos horários exatos que você define.</string>
     <string name="do_not_disturb_permission">Não perturbar a permissão</string>
-    <string name="do_not_disturb_permission_description">Permita que o Reef habilitar o Do Not Disturb durante as sessões de foco para minimizar as distrações. Isso pode ajudá-lo a ficar focado silenciando notificações enquanto você trabalha.</string>
+    <string name="do_not_disturb_permission_description">Permita que o TideFocus habilitar o Do Not Disturb durante as sessões de foco para minimizar as distrações. Isso pode ajudá-lo a ficar focado silenciando notificações enquanto você trabalha.</string>
     <string name="whitelist_apps_desc">Selecione aplicativos para excluir do modo de foco</string>
     <plurals name="whitelisted_apps">
         <item quantity="one">%1$s aplicativos permitidos</item>
@@ -84,7 +84,7 @@
     <string name="join_discord">Junte-se à Discord</string>
     <string name="maybe_later">Talvez</string>
     <string name="support_development">Desenvolvimento de apoio</string>
-    <string name="support_development_desc">Se você gosta de usar Reef, considere apoiar seu desenvolvimento. Suas contribuições nos ajudam a manter o aplicativo livre e open source.</string>
+    <string name="support_development_desc">Se você gosta de usar TideFocus, considere apoiar seu desenvolvimento. Suas contribuições nos ajudam a manter o aplicativo livre e open source.</string>
     <string name="any_amount_helps">Seu apoio de qualquer quantidade ajuda a manter este projeto vivo e melhorando.</string>
     <string name="timer_section">Temporizador</string>
     <string name="enable_dnd">Habilitar não perturbar no modo de foco</string>
