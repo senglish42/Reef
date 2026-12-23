@@ -28,8 +28,8 @@ class ReefWorker(context: Context, params: WorkerParameters): Worker(context, pa
         if (!ServiceHealthChecker.isAccessibilitySettingEnabled(safeContext)) {
             sendInstantNotification(
                 safeContext,
-                channelId = "reef_alerts",
-                channelName = "Reef Alerts",
+                channelId = "tidefocus_alerts",
+                channelName = "TideFocus Alerts",
                 title = safeContext.getString(R.string.accessibility_service_disabled_title),
                 message = safeContext.getString(R.string.accessibility_service_description),
                 notificationId = ACCESSIBILITY_ALERT_NOTIFICATION_ID
@@ -43,8 +43,8 @@ class ReefWorker(context: Context, params: WorkerParameters): Worker(context, pa
             }
             sendInstantNotification(
                 safeContext,
-                channelId = "reef_alerts",
-                channelName = "Reef Alerts",
+                channelId = "tidefocus_alerts",
+                channelName = "TideFocus Alerts",
                 title = safeContext.getString(R.string.accessibility_service_not_running),
                 message = safeContext.getString(
                     R.string.accessibility_service_not_running_description
@@ -82,7 +82,7 @@ class ReefWorker(context: Context, params: WorkerParameters): Worker(context, pa
 
         val channel =
             NotificationChannel(channelId, channelName, NotificationManager.IMPORTANCE_HIGH).apply {
-                description = "Channel for Reef alerts"
+                description = "Channel for TideFocus alerts"
             }
         manager.createNotificationChannel(channel)
 
