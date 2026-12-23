@@ -357,4 +357,7 @@
     <string name="save">Salvar</string>
     <string name="website_blocklist">Site Blocklist</string>
     <string name="website_blocklist_desc">Gerenciar sites bloqueados</string>
+    <string name="oppo_setup_title">Configuração em segundo plano para OPPO / ColorOS</string>
+    <string name="oppo_setup_description">Nas versões recentes do ColorOS, abra Configurações → Bateria → Configurações de economia de energia → Gerenciamento de bateria de aplicativos → TideFocus e permita a atividade em segundo plano. Se houver a opção Inicialização automática, ative-a também. Bloqueie o TideFocus na tela de aplicativos recentes. Os nomes dos menus podem variar.</string>
+    <string name="oppo_open_app_settings">Abrir configurações do TideFocus</string>
 </resources>
