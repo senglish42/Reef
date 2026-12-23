@@ -11,11 +11,11 @@ android {
     compileSdk = 37
 
     defaultConfig {
-        applicationId = "dev.pranav.reef"
+        applicationId = "com.senglish42.tidefocus"
         minSdk = 26
         targetSdk = 37
-        versionCode = 430
-        versionName = "4.3.0"
+        versionCode = 1
+        versionName = "1.0.0"
     }
 
     viewBinding.enable = true
